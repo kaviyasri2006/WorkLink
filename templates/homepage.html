@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+      <!-- {% load static %} -->
+
+<head>
+  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="{% static 'homepage.css' %"}> -->
+
+    <style>
+
+        .navbar{
+             border: 2px solid #008080;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #F0F8FF;
+        }
+
+        /* explanation of worklink works */
+        #explain{
+             border: 2px solid #008080;
+             height: 150px;
+             width: 100%;
+    border-top: 250px;
+    padding: 20px;
+    padding-top: 15px;
+    background-color: ;
+        }
+
+        /* job catagories */
+        #job{
+             border: 2px solid #008080;
+             height: 300px;
+             width: 100%;
+             padding: 20px;
+            
+          border-top: 100px;
+          display: grid;
+          grid-template-columns: repeat(2,1fr);
+          gap: 20px;
+          
+
+        }
+
+        .types{
+            border: 2px solid #008080;
+             height: 30px;
+             width: 150px;
+             border-radius: 15px;
+             padding: 10px;
+            padding-left: 55px;
+             margin: 0;
+
+             
+
+        }
+
+        /* get started */
+        #start{
+            border: 2px solid #008080;
+             height: 300px;
+             width: 100%;
+             padding: 20px;
+             background-color: #008080;
+             color: white;
+             text-align: center;
+
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <img src="" alt="">
+        <h3>Find Work</h3>
+        <h3>Find Workers</h3>
+        <h3>Companies</h3>
+        <h3>Services</h3>
+    </nav>
+
+
+    <div id="explain">
+        <h4 style="border: 1px solid #008080; height: 20px; padding: 4px;width: 300px; border-radius:15px ;background-color:#b1cbe2 ;">YOUR SKILLS.YOUR OPPORTUNITIES.</h4>
+
+
+        <H1>Find Work. Hire Talent. Build Your Future.</H1>
+        <h4>One platform connecting workers, teams, companies and customers.</h4>
+        <img src="" alt="">
+
+        <div>
+            <h4> What opportunity are you looking for?</h4>
+            <input type="text" placeholder="Job title, skill or service...">
+            <hr>
+            <input type="text" placeholder="City or location">
+            <button>Search Opportunities</button>
+        </div>
+
+        <h1>Explore Job Categories</h1>
+
+        <div id="job">
+            
+            <h3 class="types">Electical</h3>
+            <h3 class="types">Construction</h3>
+            <h3 class="types">Cooking</h3>
+            <h3 class="types">Social Services</h3>
+            <h3 class="types">Blue-Collar</h3>
+            <h3 class="types">Companies</h3>
+
+        </div>
+
+        <div id="start">
+            <h2>Your next opportunity starts here</h2>
+
+            <h3>Join WorkLink and connect with opportunities.</h3>
+            <button style="height:30px ;width:500px ; color: #183f3f;">Get Started</button>
+        </div>
+    </div>
+</body>
+</html>
