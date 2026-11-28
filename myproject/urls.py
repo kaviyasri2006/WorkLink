@@ -21,4 +21,5 @@ from App import views
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('',views.hiResponse),
+    path('signup',views.signUpResponse),
 ]
