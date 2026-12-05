@@ -54,11 +54,14 @@ label:hover{
   transform: translatey(2px)
  }
  fieldset{
-    margin-top: 30px;
-     height: 640px;
+    margin-right: 50px;
+     height: 620px;
   width: 500px;
     border: 2px solid black;
     border-radius: 10px;
+ }
+ fieldset{
+   
  }
 legend{
     font-size: xx-large;
@@ -68,17 +71,17 @@ legend::first-letter{
    font-size: 50px;
 }
 p{
-    margin-left: 80px;
+    margin-left: 95px;
 }
 
 .maindiv{
     display: flex;
 }
 img{
-    margin-left: 100px;
     margin-top: 100px;
 }
     </style>
+
     <!-- HTML Area -->
      <div class="maindiv">
         <img src="{% static 'logo.png' %}" alt="WorkLink Logo"
@@ -86,16 +89,16 @@ img{
         <div id="maindiv">
         <!-- <fieldset> -->
             <fieldset><legend>Join WorkLink</legend>
-             <form action="" >
-<label for="">Name</label><br>
-<input type="text"><br><br><br>
+             <form action="" id="registerForm" >
+<label for="" >Name</label><br>
+<input type="text" id="username"><br><br><br>
 <label for="">Email</label><br>
-<input type="email"><br><br><br>
+<input type="email" id="email"><br><br><br>
 <label for="">Password</label><br>
-<input type="password"><br><br><br>
+<input type="password" id="password"><br><br><br>
 <label for="">Confirm Password</label><br>
-<input type="password"><br><br><br>
-<a href=""><button>👤 Create Account ➡️</button></a><br>
+<input type="password" id="confirmpassword"><br><br><br>
+<button type="submit">👤 Create Account ➡️</button>
 <p>Already have an account? <a href="">Log-in</a> in to continue.</p>
        </form></fieldset>
     </div>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+     {% load static %}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- CSS Area -->
+    <style>
+ #maindiv{
+    margin-left: 300px;
+  height: 630px;
+  width: 500px;
+  border: 2px solid white;
+border-radius: 20px;}
+
+ label{
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+     margin-left: 100px;
+ }
+label:hover{
+    color: blue;
+}
+ input{
+    height: 50px;
+    width: 300px;
+    border: 2px solid black ;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px; 
+     margin-left: 100px; 
+     border-radius: 10px;
+      box-shadow: 50px 50px 1 black;
+ }
+ input:hover{
+   
+    transform: translatey(3px)
+ }
+ form{
+    margin-top: 20px;
+   
+ }
+ button{
+    height: 40px;
+    width: 350px;
+     margin-left: 70px;
+     border-radius: 10px;
+     background-color: blue;
+     color: white;
+ }
+ button:hover{
+  transform: translatey(2px)
+ }
+ fieldset{
+    margin-right: 50px;
+     height: 555px;
+  width: 500px;
+    border: 2px solid black;
+    border-radius: 10px;
+ }
+ fieldset{
+   
+ }
+legend{
+    font-size: xx-large;
+}
+legend::first-letter{
+    color: blue;
+   font-size: 50px;
+}
+p{
+    margin-left: 95px;
+}
+#ForgotPassword
+{
+    margin-left: 170px;
+    
+}
+a{
+    text-decoration: none;
+}
+.maindiv{
+    display: flex;
+}
+img{
+    margin-top: 100px;
+}
+    </style>
+    <!-- HTML Area -->
+     <div class="maindiv">
+        <img src="{% static 'logo.png' %}" alt="WorkLink Logo"
+     height="500" width="500">
+        <div id="maindiv">
+        <!-- <fieldset> -->
+            <fieldset><legend>Join WorkLink</legend>
+             <form action="" >
+<label for="">Name</label><br>
+<input type="text"><br><br><br>
+<label for="">Email</label><br>
+<input type="email"><br><br><br>
+<label for="">Password</label><br>
+<input type="password"><br><br>
+<a href=""><h4 id="ForgotPassword">Forgot Password?</h4></a><br>
+<a href=""><button>Login➡️</button></a><br>
+<p>Don't have an account? <a href="">Sign Up</a> to get started.</p>
+       </form></fieldset>
+    </div>
+
+     </div>
+    
+    
+</body>
+</html>
